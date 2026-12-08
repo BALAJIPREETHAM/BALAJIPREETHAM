@@ -1,9 +1,14 @@
 <div align="center">
 
-# Balaji Preetham Danthamala
-**Software Engineer · Applied AI / ML & Full-Stack Web Developer**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B7CFF,50:46E39A,100:FFB86B&height=4&animation=fadeIn" width="100%" alt="Top Gradient Bar" />
 
-[![🌐 Visit Live Portfolio](https://img.shields.io/badge/🌐_LIVE_PORTFOLIO-balajipreetham--portfolio.web.app-8B7CFF?style=for-the-badge)](https://balajipreetham-portfolio.web.app/)
+# Balaji Preetham Danthamala
+
+<a href="https://balajipreetham-portfolio.web.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=8B7CFF&center=true&vCenter=true&width=740&lines=Flagship+Live+Site%3A+balajipreetham-portfolio.web.app;Software+Engineer+%7C+Applied+AI%2FML+%26+NLP+Specialist;Zero-Framework+Web+%2B+Firebase+%2B+Gemini+2.5+Edge+AI;Integrated+M.Tech+Software+Engineering+%E2%80%A2+VIT-AP+2026" alt="Animated Role & Portfolio Banner" />
+</a>
+
+[![🌐 Live Portfolio](https://img.shields.io/badge/🌐_LIVE_PORTFOLIO-balajipreetham--portfolio.web.app-8B7CFF?style=for-the-badge)](https://balajipreetham-portfolio.web.app/)
 [![📄 Résumé PDF](https://img.shields.io/badge/📄_RÉSUMÉ-Download_PDF-FFB86B?style=for-the-badge)](https://balajipreetham-portfolio.web.app/Balaji_Preetham_Resume.pdf)
 [![💼 LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/danthamala-balaji-preetham-2502a7234)
 [![✉️ Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:balajipreethamdbp@gmail.com)
@@ -14,8 +19,10 @@
   <tr>
     <td align="center">
       <h3>🚀 Featured Live Project: <a href="https://balajipreetham-portfolio.web.app/">balajipreetham-portfolio.web.app</a></h3>
+      <a href="https://balajipreetham-portfolio.web.app/">
+        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2400&pause=800&color=46E39A&center=true&vCenter=true&width=680&lines=%24+status+--live+https%3A%2F%2Fbalajipreetham-portfolio.web.app;Architecture%3A+Semantic+HTML5+%7C+CSS3+Tokens+%7C+Modular+ES6%2B;AI+Engine%3A+Damerau-Levenshtein+NLU+%2B+Gemini+2.5+Worker;Telemetry%3A+Firebase+RTDB+%2B+Auth+30-Day+Visitor+Analytics" alt="Live Portfolio Terminal Ticker" />
+      </a>
       <p>
-        <b>Zero-Framework Dynamic Web Platform · Real-Time Firebase Telemetry · Hybrid Gemini 2.5 AI Assistant</b><br/>
         <a href="https://balajipreetham-portfolio.web.app/"><b>Explore Live Site ↗</b></a> &nbsp;·&nbsp;
         <a href="https://balajipreetham-portfolio.web.app/projects.html"><b>Projects ↗</b></a> &nbsp;·&nbsp;
         <a href="https://balajipreetham-portfolio.web.app/skills.html"><b>Skills ↗</b></a> &nbsp;·&nbsp;
@@ -27,9 +34,9 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B7CFF,50:46E39A,100:FFB86B&height=2&animation=fadeIn" width="100%" alt="Section Divider" />
 
-### 🌟 Flagship Highlight — Interactive Developer Portfolio & Edge AI
+### 🌟 #1 Flagship Highlight — Interactive Developer Portfolio & Edge AI
 
 > **Live Production URL:** [**https://balajipreetham-portfolio.web.app/**](https://balajipreetham-portfolio.web.app/)
 
@@ -116,7 +123,7 @@ class BalajiPreetham:
   </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B7CFF,50:46E39A,100:FFB86B&height=2&animation=fadeIn" width="100%" alt="Section Divider" />
 
 <div align="center">
 
@@ -130,5 +137,7 @@ class BalajiPreetham:
 [![X](https://img.shields.io/badge/X-@PREETHAM__X__-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/PREETHAM_X_/)
 [![Instagram](https://img.shields.io/badge/Instagram-@preetham__x__-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/preetham_x_/)
 [![Bold](https://img.shields.io/badge/Bold_Profile-1E293B?style=flat-square)](https://in.bold.pro/my/balajipreetham-dbold-250120231808)
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B7CFF,50:46E39A,100:FFB86B&height=4&animation=fadeIn" width="100%" alt="Bottom Gradient Bar" />
 
 </div>
